@@ -1,0 +1,11 @@
+To
+$person.name
+$person.address.street
+$person.address.city
+
+Dear $person.name,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+#foreach($i in [1..50])-#end  ## 分页分隔线
+

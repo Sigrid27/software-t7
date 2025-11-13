@@ -1,0 +1,80 @@
+To
+MacDonald
+Main Street
+$person.address.city
+
+Dear MacDonald,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+Smith
+Cuba Street
+$person.address.city
+
+Dear Smith,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+Turner
+Worchester Street
+$person.address.city
+
+Dear Turner,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+O'Brian
+Manchester Street
+$person.address.city
+
+Dear O'Brian,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+Miller
+Salisbury Street
+$person.address.city
+
+Dear Miller,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+Meyer
+Main Street
+$person.address.city
+
+Dear Meyer,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+Mueller
+Cook Street
+$person.address.city
+
+Dear Mueller,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
+To
+Wang
+Albert Street
+$person.address.city
+
+Dear Wang,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------  
